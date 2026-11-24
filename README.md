@@ -52,6 +52,6 @@ Cada laboratorio sigue una de dos plantillas según su naturaleza:
 *   **Plantilla B Hardening, Auditoría y Bastionado:** Para labs defensivos (reducción de superficie de ataque, auditorías, políticas de acceso). Incluye mapeo a mitigaciones **MITRE**, evidencia de métricas antes/después y comparativa de mejora.
 
 ### 📝 Estructura de Documentación
-Cada paso dentro de un laboratorio documenta rigurosamente el flujo: **Objetivo ➡️ Hipótesis ➡️ Acción Ejecutada ➡️ Evidencia ➡️ Análisis ➡️ Conclusión**. El objetivo no es solo mostrar comandos ejecutados, sino plasmar el razonamiento analítico detrás de cada decisión, replicando exactamente la lógica de un **Analista SOC L1** en un entorno real.
+Cada paso dentro de un laboratorio documenta rigurosamente el flujo: **Objetivo ➡️ Hipótesis ➡️ Acción Ejecutada ➡️ Evidencia ➡️ Análisis ➡️ Conclusión**. El objetivo no es solo mostrar comandos ejecutados, sino plasmar el razonamiento analítico detrás de cada decisión, simulando flujos de trabajo y metodologías utilizados por un  **Analista SOC L1** en un entorno real.
 
 
